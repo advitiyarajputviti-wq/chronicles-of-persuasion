@@ -4,307 +4,80 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chronicles of Persuasion — The Evolution of Media, Propaganda &amp; the Human Mind (1440–2026)</title>
-  <meta name="description" content="An interactive museum-grade journey through 580+ years of human media (1440–2026): propaganda, campaigns, famous taglines, patrons, human brain psychology, triadic color art styles, and nostalgic era audio.">
+  <meta name="description" content="A museum-grade editorial infographic tracing how media evolved from 1440 printing presses to 2026 algorithmic feeds—featuring authentic Wikimedia Commons plates, real recorded archival audio, and harmonized 120° triadic palettes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- TOP NAVIGATION -->
-  <header class="top-nav">
-    <div class="container top-nav-inner">
-      <a href="#top" class="brand" aria-label="Chronicles of Persuasion Home">
-        <span class="brand-triad-mark" aria-hidden="true">
-          <span></span><span></span><span></span>
-        </span>
-        <span class="brand-text">
-          <span class="brand-title">Chronicles of Persuasion</span>
-          <span class="brand-sub">Media · Propaganda · Mind · 1440–2026</span>
-        </span>
+  <!-- TIER 1: QUIET ARCHIVAL TOP BAR -->
+  <header class="top-bar">
+    <div class="container top-bar-inner">
+      <a href="#top" class="site-brand">
+        <span class="triad-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="site-brand-name">Chronicles of Persuasion</span>
       </a>
-
-      <nav class="nav-links" aria-label="Primary sections">
-        <a href="#era-dossier">Era Dossier</a>
-        <a href="#dominance-atlas">Dominance Atlas</a>
-        <a href="#propaganda-engine">Propaganda Engine</a>
-        <a href="#campaign-hall">Hall of Campaigns</a>
-        <a href="#soundboard-vault">Soundboard Vault</a>
+      <nav class="top-nav" aria-label="Sections">
+        <a href="#dominance-chart">Dominance Chart</a>
+        <a href="#persuasion-arc">Persuasion Arc</a>
       </nav>
-
-      <div class="nav-actions">
-        <button id="mute-toggle-btn" class="btn-mute" type="button" aria-pressed="false">
-          <span id="mute-icon" aria-hidden="true">🔊</span>
-          <span id="mute-label">Audio On</span>
-        </button>
-      </div>
+      <button id="mute-btn" class="mute-btn" type="button" aria-pressed="false">Audio On</button>
     </div>
   </header>
 
   <main id="top">
-    <!-- HERO SECTION -->
-    <section class="hero">
+    <!-- TIER 2: FOCUSED MASTHEAD & 8-ERA CHAPTER STRIP -->
+    <section class="masthead">
       <div class="container">
-        <div class="hero-eyebrow">
-          <span>Interactive Museum Archive</span>
-          <span>•</span>
-          <span>120° Triadic Art &amp; Web Audio Synthesis</span>
-        </div>
+        <span class="masthead-kicker">Interactive Museum Exhibition · 1440–2026</span>
+        <h1>How Media Evolved &amp; Rewired the Human Mind</h1>
+        <p class="masthead-sub">
+          Choose any chapter below to read one clear visual folio: authentic archival art, real recorded audio, hardware tools, famous campaigns, patrons of power, brain psychology, and a harmonized 120° triadic palette.
+        </p>
 
-        <div class="hero-grid">
-          <div>
-            <h1>From Carved Woodblocks to <em>Algorithmic Minds</em></h1>
-            <p class="hero-lead">
-              How did ink pressed onto damp rag paper evolve into neural feeds that steer elections and human desire? Explore eight eras of media tools, famous campaigns, taglines, patrons of power, brain psychology, era-authentic art styles, and instant nostalgic sound signatures.
-            </p>
-            <div class="hero-cta-row">
-              <button id="hero-enter-btn" class="btn-primary-triad" type="button">
-                <span>▶</span>
-                <span>Enter with Sound &amp; Play Era 1</span>
-              </button>
-              <a href="#era-dossier" class="btn-ghost">Explore the Era Dossier ↓</a>
-              <a href="#soundboard-vault" class="btn-ghost">Jump to Soundboard</a>
-            </div>
-          </div>
-
-          <div class="hero-stats" aria-label="Archive highlights">
-            <div class="stat-tile">
-              <strong>586 Yrs</strong>
-              <span>1440 Gutenberg to 2026 AI</span>
-            </div>
-            <div class="stat-tile">
-              <strong>8 Eras</strong>
-              <span>Distinct art style &amp; triadic wheel</span>
-            </div>
-            <div class="stat-tile">
-              <strong>8 Sounds</strong>
-              <span>Zero-MP3 synthesized nostalgia</span>
-            </div>
-            <div class="stat-tile">
-              <strong>40 Tools</strong>
-              <span>Patrons, taglines &amp; brain science</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 8-ERA VISUAL TIMELINE RIBBON -->
-        <div id="timeline-ribbon" class="timeline-ribbon" role="tablist" aria-label="Select media era"></div>
+        <div id="chapter-strip" class="chapter-strip" role="tablist" aria-label="Media eras"></div>
       </div>
     </section>
 
-    <!-- SECTION 1: MASTER INTERACTIVE ERA STAGE -->
-    <section id="era-dossier" class="section-block">
+    <!-- TIER 3: MASTER ERA INFOGRAPHIC FOLIO (Linear Reading Path I -> IV) -->
+    <article id="era-folio" class="folio container" aria-live="polite">
+      <!-- Populated cleanly by app.js -->
+    </article>
+
+    <!-- TIER 4A: WHICH MEDIA RULED EACH CENTURY -->
+    <section id="dominance-chart" class="appendix-section">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Section 01 · Interactive Deep-Dive Dossier</span>
-            <h2>The Master Era Stage</h2>
-            <p>Click any era below (or use your keyboard <strong>← / →</strong> arrows) to morph the site’s art style, 120° triadic color palette, nostalgic sound machine, and historical dossier.</p>
-          </div>
+        <div class="appendix-head">
+          <span class="masthead-kicker">Section 02 · Historical Dominance</span>
+          <h2>Which Media Ruled Each Century?</h2>
+          <p>Estimated share of mass-persuasion attention across all eight eras. Click any row to jump directly to that chapter’s full folio.</p>
         </div>
-
-        <!-- ERA RAIL -->
-        <div class="era-rail-wrap">
-          <button id="era-prev-btn" class="rail-arrow" type="button" aria-label="Previous era">‹</button>
-          <div id="era-rail" class="era-rail" role="tablist" aria-label="Era selector rail"></div>
-          <button id="era-next-btn" class="rail-arrow" type="button" aria-label="Next era">›</button>
-        </div>
-
-        <!-- MORPHING STAGE -->
-        <article id="era-stage" class="era-stage" aria-live="polite">
-          <div class="stage-top-grid">
-            <!-- Artwork Column -->
-            <div class="stage-artwork-col">
-              <div class="stage-artwork-frame">
-                <div class="browser-chrome" aria-hidden="true">
-                  <span>● NetScape Archive v4.0</span>
-                  <span class="browser-url">http://media-chronicle.org/era-07/web-2-0</span>
-                  <span class="browser-btns"><span>_</span><span>□</span><span>×</span></span>
-                </div>
-                <img id="stage-artwork-img" src="assets/era1_print.png" alt="Era illustration">
-              </div>
-              <div class="artwork-caption">
-                <span id="stage-artwork-caption"></span>
-                <span id="stage-art-badge" class="artwork-era-badge"></span>
-              </div>
-            </div>
-
-            <!-- Metadata, Tagline, Audio & Triadic Color Wheel Column -->
-            <div class="stage-meta-col">
-              <div class="stage-badges">
-                <span id="stage-years-badge" class="badge-pill badge-c1"></span>
-                <span id="stage-dominant-pill" class="badge-pill badge-c2"></span>
-                <span id="stage-era-num-pill" class="badge-pill badge-c3"></span>
-              </div>
-
-              <h3 id="stage-title" class="stage-title"></h3>
-              <p id="stage-subtitle" class="stage-subtitle"></p>
-
-              <!-- Famous Tagline Banner -->
-              <div class="tagline-banner">
-                <span class="tagline-label">Famous Era Tagline / Slogan</span>
-                <div id="stage-tagline" class="tagline-quote"></div>
-                <div id="stage-tagline-sec" class="tagline-secondary"></div>
-              </div>
-
-              <!-- Instant Nostalgic Audio Trigger -->
-              <div class="stage-audio-card">
-                <button id="stage-play-btn" class="btn-play-era" type="button">
-                  <span class="play-icon" aria-hidden="true">▶</span>
-                  <span id="stage-play-label">Play Era Sound</span>
-                  <span class="vu-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-                </button>
-                <div class="stage-audio-info">
-                  <strong id="stage-audio-name"></strong>
-                  <span id="stage-audio-cue"></span>
-                </div>
-              </div>
-
-              <!-- Interactive SVG Triadic Color Wheel -->
-              <div class="triad-widget">
-                <div id="triad-wheel-container" aria-label="Triadic color wheel diagram"></div>
-                <div class="triad-swatches">
-                  <div id="triad-name" class="triad-title"></div>
-                  <div id="triad-swatches-list"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Dossier Tabs + Show All Toggle -->
-          <div class="dossier-bar">
-            <div class="dossier-tabs" role="tablist" aria-label="Era dossier sections">
-              <button class="dossier-tab is-active" data-tab="tools" type="button" role="tab">1. Media &amp; Tools</button>
-              <button class="dossier-tab" data-tab="campaign" type="button" role="tab">2. Campaign &amp; Today</button>
-              <button class="dossier-tab" data-tab="patrons" type="button" role="tab">3. Patrons of Power</button>
-              <button class="dossier-tab" data-tab="psychology" type="button" role="tab">4. Brain &amp; Psychology</button>
-              <button class="dossier-tab" data-tab="art" type="button" role="tab">5. Art Style &amp; Artists</button>
-            </div>
-            <button id="expand-all-btn" class="btn-expand-all" type="button" aria-pressed="false">
-              Expand All Details
-            </button>
-          </div>
-
-          <div id="dossier-panels" class="dossier-panels">
-            <section id="panel-tools" class="dossier-panel is-active" role="tabpanel"></section>
-            <section id="panel-campaign" class="dossier-panel" role="tabpanel"></section>
-            <section id="panel-patrons" class="dossier-panel" role="tabpanel"></section>
-            <section id="panel-psychology" class="dossier-panel" role="tabpanel"></section>
-            <section id="panel-art" class="dossier-panel" role="tabpanel"></section>
-          </div>
-        </article>
+        <div id="dominance-legend" class="legend-strip"></div>
+        <div id="dominance-rows" class="dominance-rows"></div>
       </div>
     </section>
 
-    <!-- SECTION 2: WHICH MEDIA RULED EACH ERA (DOMINANCE ATLAS) -->
-    <section id="dominance-atlas" class="section-block">
+    <!-- TIER 4B: HOW PROPAGANDA, CAMPAIGNING & MARKETING ENTERED MEDIA -->
+    <section id="persuasion-arc" class="appendix-section is-alt">
       <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Section 02 · Historical Share &amp; Dominance</span>
-            <h2>Which Media Ruled Each Era?</h2>
-            <p>Relative cultural and persuasive dominance across centuries (estimated share of mass-persuasion attention). Click any era bar to inspect its dominant ruler, load its dossier, and hear its sound.</p>
-          </div>
+        <div class="appendix-head">
+          <span class="masthead-kicker">Section 03 · Evolution of Persuasion</span>
+          <h2>How Propaganda, Campaigning &amp; Marketing Entered Media</h2>
+          <p>Six decisive inflection points showing how neutral communication tools gradually absorbed ideology, advertising, Freudian PR, broadcast emotion, and algorithmic targeting.</p>
         </div>
-
-        <div class="atlas-card">
-          <div id="atlas-legend" class="atlas-legend"></div>
-          <div id="atlas-bars" class="atlas-bars"></div>
-          <div id="atlas-inspector" class="atlas-inspector"></div>
-        </div>
+        <div id="persuasion-spine" class="spine-grid"></div>
       </div>
     </section>
-
-    <!-- SECTION 3: HOW PROPAGANDA, CAMPAIGNING & MARKETING ENTERED MEDIA -->
-    <section id="propaganda-engine" class="section-block">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Section 03 · Evolution of Persuasion</span>
-            <h2>How Propaganda, Campaigning &amp; Marketing Entered Media</h2>
-            <p>Trace the six decisive pivots where simple communication technology slowly absorbed ideology, commercial hype, Freudian public relations, broadcast terror, lifestyle tribes, and algorithmic microtargeting.</p>
-          </div>
-        </div>
-
-        <div id="persuasion-grid" class="persuasion-grid"></div>
-      </div>
-    </section>
-
-    <!-- SECTION 4: HALL OF FAMOUS CAMPAIGNS & ETERNAL TAGLINES -->
-    <section id="campaign-hall" class="section-block">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Section 04 · Iconic Campaigns &amp; Living Echoes</span>
-            <h2>Hall of Famous Campaigns &amp; Taglines</h2>
-            <p>Toggle any card between its original historical campaign story and <strong>How It Still Affects People Today</strong>—or tap play to hear that era’s nostalgic audio cue.</p>
-          </div>
-          <div class="filter-row" role="group" aria-label="Filter campaigns">
-            <button class="filter-btn is-active" data-filter="all" type="button">All (8)</button>
-            <button class="filter-btn" data-filter="political" type="button">Political Propaganda</button>
-            <button class="filter-btn" data-filter="commercial" type="button">Commercial Branding</button>
-            <button class="filter-btn" data-filter="digital" type="button">Digital &amp; Algorithmic</button>
-          </div>
-        </div>
-
-        <div id="campaigns-grid" class="campaigns-grid"></div>
-      </div>
-    </section>
-
-    <!-- SECTION 5: NOSTALGIA MEDIA SOUNDBOARD VAULT -->
-    <section id="soundboard-vault" class="section-block">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-kicker">Section 05 · Procedural Web Audio Synthesizer</span>
-            <h2>The Nostalgia Media Soundboard Vault</h2>
-            <p>Every historic media machine carries a Pavlovian sound signature engineered straight into human memory. Click any pad for instant procedural playback—zero external MP3 files required.</p>
-          </div>
-        </div>
-
-        <div id="soundboard-grid" class="soundboard-grid"></div>
-      </div>
-    </section>
-
-    <footer class="container site-footer">
-      <div>
-        <strong>Chronicles of Persuasion (1440–2026)</strong> — Zero-build interactive educational museum. Works fully offline and via direct file opening.
-      </div>
-      <div>
-        Audio synthesized live via Web Audio API · Bespoke era-authentic triadic illustrations
-      </div>
-    </footer>
   </main>
 
-  <!-- PERSISTENT BOTTOM OSCILLOSCOPE AUDIO DOCK -->
-  <aside class="audio-dock" aria-label="Era nostalgia audio player">
-    <div class="container audio-dock-inner">
-      <div class="dock-controls">
-        <button id="dock-play-btn" class="dock-play-btn" type="button">
-          <span aria-hidden="true">▶</span>
-          <span>Play Cue</span>
-        </button>
-        <button id="dock-ambient-btn" class="dock-ambient-btn" type="button" aria-pressed="false">
-          Ambient Off
-        </button>
-      </div>
-
-      <div class="dock-now">
-        <strong id="dock-sound-title">Gutenberg Press &amp; Crier Bell</strong>
-        <span id="dock-era-meta">ERA 01 · 1440–1799</span>
-      </div>
-
-      <canvas id="oscilloscope" width="420" height="40" aria-label="Live audio waveform"></canvas>
-
-      <div id="dock-quick-pills" class="dock-quick-pills" aria-label="Quick trigger era sounds 1 to 8"></div>
-
-      <label class="dock-vol" for="dock-volume">
-        <span>VOL</span>
-        <input id="dock-volume" type="range" min="0" max="1" step="0.02" value="0.72">
-      </label>
+  <footer class="site-footer">
+    <div class="container site-footer-inner">
+      <span><strong>Chronicles of Persuasion (1440–2026)</strong> — Archival plates &amp; audio sourced from Wikimedia Commons &amp; Library of Congress (Public Domain / CC).</span>
+      <span>Harmonized 60-30-10 Triadic Color System · Offline-ready</span>
     </div>
-  </aside>
+  </footer>
 
   <script src="data.js"></script>
   <script src="audio.js"></script>
